@@ -5,7 +5,7 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 
-class agenda extends Model
+class Agenda extends Model
 {
     use HasFactory;
 
@@ -13,4 +13,6 @@ class agenda extends Model
         'judul',
         'keterangan'
     ];
+    protected $table = 'agenda';
+
 }
